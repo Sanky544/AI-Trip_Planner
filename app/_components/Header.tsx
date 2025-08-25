@@ -32,7 +32,9 @@ function Header() {
         {/* Logo */}
         <div className='flex gap-2 items-center'>
         <Image src={'/logo.svg'} alt={'logo'} width={30} height={30} />
-        <h2 className='font-bold text-2xl'>AI Trip Planner</h2>
+        <Link href={'/'}>
+            <h1 className='font-bold text-2xl'>Wanderlust AI</h1>
+        </Link>
         </div>
         {/* Menu Options */}
         <div className='flex gap-8 items-center'>
@@ -46,7 +48,9 @@ function Header() {
         {!user? <SignInButton mode='modal'>
         <Button>Get Started</Button>
         </SignInButton>:
-        <Button>Create New Trip</Button>}
+        <Link href={'/create-new-trip'}>
+            <Button>Create New Trip</Button>
+        </Link>}
     </div>
     )
 }

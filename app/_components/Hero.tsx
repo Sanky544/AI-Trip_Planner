@@ -36,6 +36,8 @@ function Hero() {
       router.push('/sign-in');
       return ;
     }
+    //Navigate to create new trip page
+    router.push('/create-new-trip'); 
   }
 
   return (
