@@ -6,7 +6,7 @@ import HeroVideoDialog from '@/components/magicui/hero-video-dialog';
 import { useRouter } from 'next/navigation';
 import React from 'react'
 
-const suggestions = [
+export const suggestions = [
   {
     title: 'Create New Trip',
     icon: <Globe2 className='text-blue-400 h-5 w-5'/>
